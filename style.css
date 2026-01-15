@@ -1,0 +1,546 @@
+/* 
+
+  ملف التنسيق الرئيسي
+  almawasi medical center
+
+  طالب: أحمد
+  2026
+  
+*/
+
+/* =====  ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    direction: rtl;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    background-color: #FFFFFF;
+    line-height: 1.6;
+
+
+}
+
+/* =====   الألوان   ===== */
+:root {
+    --primary-white: #FFFFFF;
+    --primary-light-blue: #E8F4F8;
+    --primary-green: #28A745;
+    --primary-red: #DC3545;
+    --dark-gray: #333333;
+    --light-gray: #999999;
+    --border-gray: #CCCCCC;
+}
+
+ .navbar {
+    background-color: var(--primary-light-blue);
+    padding: 15px 30px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+.navbar-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-right: 50px;
+
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 30px;
+    flex-direction: row-reverse;
+}
+
+.nav-link {
+    font-size: 16px;
+    color: var(--dark-gray);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    padding: 8px 0;
+}
+
+.nav-link:hover {
+    color: var(--primary-green);
+}
+
+.nav-link.active {
+    color: var(--primary-green);
+    border-bottom: 2px solid var(--primary-green);
+}
+
+ 
+.hero {
+    background-color: var(--primary-white);
+    border-bottom: 3px solid var(--primary-light-blue);
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-bottom: 20px;
+}
+
+.hero-tagline {
+    font-size: 28px;
+    color: var(--light-gray);
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 16px;
+    color: var(--dark-gray);
+    line-height: 1.8;
+}
+
+/* ===== قسم الخدمات ===== */
+
+.services {
+    background-color: var(--primary-white);
+    padding: 40px 30px;
+    border-right: 4px solid var(--primary-green);
+
+
+}
+
+.services-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.services-content h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.services-content p {
+    font-size: 16px;
+    color: var(--dark-gray);
+    line-height: 1.8;
+    text-align: right;
+}
+
+ 
+.dashboard {
+    background-color: var(--primary-light-blue);
+    padding: 60px 30px;
+
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    background-color: var(--primary-white);
+    border: 1px solid var(--border-gray);
+    padding: 30px 25px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    font-size: 14px;
+    color: var(--light-gray);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.card-number {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--primary-green);
+}
+
+/* =====  ===== */
+
+.footer {
+    background-color: var(--dark-gray);
+    color: var(--primary-white);
+    padding: 20px 30px;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 40px;
+
+
+}
+
+ 
+@media (max-width: 768px) {
+    .dashboard-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-title {
+        font-size: 36px;
+    }
+    
+    .hero-tagline {
+        font-size: 20px;
+
+
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .navbar-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .navbar-logo {
+        margin-right: 0;
+    }
+    
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .hero-tagline {
+        font-size: 16px;
+    }
+}
+
+
+/* ===== صفحة المخزون - v    ===== */
+
+.page-header {
+    background-color: var(--primary-white);
+    border-bottom: 3px solid var(--primary-light-blue);
+    padding: 40px 30px;
+
+}
+
+.page-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: right;
+}
+
+.page-header-content h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-bottom: 10px;
+
+}
+
+.page-header-content p {
+    font-size: 16px;
+    color: var(--light-gray);
+}
+
+/* =====   الأدوية ===== */
+
+.medicines-section {
+    background-color: var(--primary-light-blue);
+    padding: 40px 30px;
+
+}
+
+.medicines-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* ===== بطاقة الدواء ===== */
+
+.medicine-card {
+    background-color: var(--primary-white);
+    border: 2px solid var(--primary-light-blue);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: right;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.medicine-card:hover {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.medicine-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-bottom: 10px;
+
+}
+
+.medicine-category {
+    font-size: 12px;
+    color: var(--light-gray);
+    font-style: italic;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-gray);
+}
+
+.medicine-expiry {
+    font-size: 12px;
+    color: var(--dark-gray);
+    margin-bottom: 12px;
+
+}
+
+ 
+.stock-badge {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.stock-in {
+    background-color: var(--primary-green);
+    color: var(--primary-white);
+}
+
+.stock-out {
+    background-color: var(--primary-red);
+    color: var(--primary-white);
+
+
+}
+ 
+@media (max-width: 768px) {
+    .medicines-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .page-header-content h1 {
+        font-size: 28px;
+    }
+}
+
+/* ===== تصميم متجاوب للهواتف الذكية ===== */
+
+@media (max-width: 480px) {
+    .medicines-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .page-header {
+        padding: 20px 15px;
+    }
+    
+    .medicines-section {
+        padding: 20px 15px;
+    }
+    
+    .page-header-content h1 {
+        font-size: 24px;
+    }
+}
+
+
+/* ===== صفحة الأدوية المنتهية - أنماط محددة ===== */
+
+.expiry-page-header {
+    background-color: rgba(220, 53, 69, 0.1);
+    border-right: 4px solid var(--primary-red);
+    padding: 40px 30px;
+
+}
+
+.expiry-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: right;
+}
+
+.expiry-header-content h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--primary-red);
+    margin-bottom: 10px;
+
+}
+
+.expiry-header-content p {
+    font-size: 16px;
+    color: var(--dark-gray);
+}
+
+/* =====  ===== */
+
+.alert-banner {
+    background-color: var(--primary-red);
+    color: var(--primary-white);
+    padding: 15px 20px;
+    margin: 20px 30px;
+    border-radius: 4px;
+    max-width: 1140px;
+    margin-right: auto;
+    margin-left: auto;
+
+
+}
+
+.alert-content {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* =====   الأدوية المنتهية ===== */
+
+.expired-medicines-section {
+    background-color: var(--primary-light-blue);
+    padding: 40px 30px;
+
+}
+
+.expired-medicines-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* ===== بطاقة الدواء المنتهي ===== */
+
+.expired-medicine-card {
+    background-color: var(--primary-white);
+    border-left: 4px solid var(--primary-red);
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: right;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.expired-medicine-card:hover {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.expired-header {
+    margin-bottom: 12px;
+
+}
+
+.expired-medicine-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary-red);
+    text-decoration: line-through;
+    margin: 0;
+
+}
+
+.expired-medicine-category {
+    font-size: 12px;
+    color: var(--light-gray);
+    font-style: italic;
+    margin-bottom: 10px;
+
+}
+
+.expired-medicine-date {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--primary-red);
+    margin-bottom: 10px;
+
+}
+
+.expired-days-overdue {
+    font-size: 12px;
+    color: var(--dark-gray);
+    margin: 0;
+
+}
+
+/* =====  ===== */
+
+@media (max-width: 768px) {
+    .expiry-header-content h1 {
+        font-size: 28px;
+    }
+    
+    .expired-medicine-card {
+        padding: 15px;
+    }
+}
+
+ 
+@media (max-width: 480px) {
+    .expiry-page-header {
+        padding: 20px 15px;
+    }
+    
+    .alert-banner {
+        margin: 15px 15px;
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+    
+    .expired-medicines-section {
+        padding: 20px 15px;
+    }
+    
+    .expiry-header-content h1 {
+        font-size: 24px;
+    }
+    
+    .expired-medicine-card {
+        padding: 12px;
+    }
+}
